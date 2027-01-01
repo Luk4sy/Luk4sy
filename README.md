@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-2c934e6352ca.svg" width="900" alt="Hi, I'm Lukasy. Software Engineering at Tianjin University of Technology; MScTP at The Hong Kong University of Science and Technology (Guangzhou). Tech stack and recent GitHub contributions." />
+<img src="./assets/profile-0234e16a87a7.svg" width="900" alt="Hi, I'm Lukasy. Software Engineering at Tianjin University of Technology; MScTP at The Hong Kong University of Science and Technology (Guangzhou). Tech stack and recent GitHub contributions." />
 
 <a href="mailto:luk4sy@gmail.com">Contact · luk4sy@gmail.com</a>
 
